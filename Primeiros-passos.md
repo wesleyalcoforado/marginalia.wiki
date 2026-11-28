@@ -8,7 +8,7 @@ Na primeira vez, o Marginalia mostra uma janelinha para escolher o **vault**: a 
 - **Abrir pasta…**: usa uma pasta existente.
 - Os vaults usados antes aparecem na lista (o mais recente primeiro).
 
-> 📷 *Screenshot: a janela de escolha do vault.*
+<img src="imagens/janela-escolha-vault.png" alt="A janela de escolha do vault" width="380">
 
 Você pode ter vários vaults e trocar entre eles quando quiser (**Arquivo → Abrir vault…**).
 
@@ -24,7 +24,7 @@ Três jeitos de abrir:
 
 Para um zip, o app pergunta se deve **abrir direto** (lê de dentro do zip) ou **copiar para cache** (útil quando o zip está num NAS lento; a cópia é apagada ao sair). Suas imagens nunca são alteradas.
 
-> 📷 *Screenshot: a janela vazia com o convite "Abrir nova fonte".*
+![A janela vazia, com o convite para abrir uma fonte](imagens/janela-vazia-abrir-nova-fonte.png)
 
 ## 3. Navegue pela imagem
 

@@ -2,7 +2,7 @@
 
 Documentos antigos costumam ter pouco contraste, manchas ou tinta desbotada. Os **ajustes** melhoram a leitura **sem alterar o arquivo original**: eles valem só na tela e ficam guardados por imagem nas preferências do app.
 
-> 📷 *Screenshot: o painel de ajustes aberto à direita, com as barras de brilho, contraste e nitidez.*
+![O painel de ajustes aberto à direita da imagem](imagens/ajustes-de-imagem.png)
 
 ## Abrir o painel
 

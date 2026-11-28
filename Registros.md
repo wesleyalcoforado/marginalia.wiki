@@ -2,7 +2,7 @@
 
 Uma fonte (uma caixa de documentos, um livro, um PDF grande) costuma guardar **vários documentos diferentes**. Um **registro** é um intervalo de imagens da fonte com um nome, por exemplo *"Inventário de João Silva"*. Serve para agrupar o que você anotou sobre aquele documento. É **opcional**: sem registros, tudo funciona como sempre.
 
-> 📷 *Screenshot: a faixa de registro no alto da imagem, com os botões de início, fim e renomear.*
+![A faixa de registro no alto da imagem](imagens/registros.png)
 
 ## Marcar um registro
 

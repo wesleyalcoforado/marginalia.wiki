@@ -2,7 +2,7 @@
 
 Você anota de duas maneiras que se combinam: **grifos** (marcações sobre a imagem) e **notas rápidas** (texto). Tudo é guardado no vault, e as imagens originais ficam intactas.
 
-> 📷 *Screenshot: uma imagem com grifo retangular e seta, e a caixa de nota rápida embaixo.*
+![Um grifo retangular e uma seta sobre a imagem, e a nota rápida embaixo](imagens/anotar.png)
 
 ## Grifos
 

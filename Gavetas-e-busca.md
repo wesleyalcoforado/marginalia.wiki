@@ -10,7 +10,7 @@ As **gavetas** ficam num painel ao lado da imagem e servem para **rever, buscar,
 
 Clicar no mesmo ícone de novo fecha o painel. Dá para **arrastar a borda direita** do painel para deixá-lo mais largo ou mais estreito; o app lembra a largura.
 
-> 📷 *Screenshot: a gaveta de Notas aberta com a árvore de fontes e registros.*
+![A gaveta de Notas, com busca, filtros e a árvore de fontes e registros](imagens/gaveta-notas.png)
 
 ## Notas
 

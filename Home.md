@@ -2,7 +2,7 @@
 
 O Marginalia é um leitor de imagens para **pesquisa genealógica** (macOS e Windows). Ele abre digitalizações de livros paroquiais, inventários e outros documentos, e deixa você **anotar sem alterar as imagens**: grifos sobre a imagem e uma nota rápida que vira **nota** ou **tarefa**, guardadas em arquivos de texto que o [Obsidian](https://obsidian.md) também lê.
 
-> 📷 *Screenshot: a janela principal com uma imagem aberta, um grifo e a gaveta de notas.*
+![A janela principal do Marginalia, com a gaveta de notas aberta ao lado da imagem](imagens/gaveta-notas.png)
 
 ## Por onde começar
 
