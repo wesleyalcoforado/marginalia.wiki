@@ -25,7 +25,7 @@ A caixa na parte de baixo da janela. **Não existe botão "salvar"**: a **primei
 - Mudar de imagem, página, fonte ou vault **termina** a nota atual; a próxima letra cria uma nota nova no lugar novo.
 - Se a gravação falhar (por exemplo, o NAS caiu), o texto fica na caixa, o app avisa e tenta de novo. Se você sair no meio, o texto é guardado e volta na próxima abertura.
 
-> 📷 *Screenshot: a nota rápida com texto e a mensagem "nota salva" na barra de status.*
+![Depois de finalizar, a barra de status mostra "nota salva" com o nome do arquivo](imagens/nota-rapida-salva.png)
 
 ### Tarefas
 
